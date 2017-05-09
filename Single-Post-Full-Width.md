@@ -1,24 +1,26 @@
-## Single Post Full Width
+## Сторінка Single Post Full
 
 ***
+Містить хедер,  основна частина та футер. 
 
-The _header_ contains menu, click settings.
+Хедер містить в собі логотип, навігаційне меню та заголовок.
 
+Основна частина містить:
+* велику картинку;
+* теги для пошуку статті;
+* назву статті;
+* аватар автора;
+* кількість переглядів;
+* кількість коментарів;
+* кількість вподобань;
+* кількість поширень статті в соціальних мережах;
+* текст статті;
+* блок із соціальними іконками для поширювання статті;
+* блок з автором (аватар, ім’я, соціальні іконки на сторінку автора,  коротка біографія);
+* блок коментарів до статті (аватар користувача, ім’я, дату та текст);
+* блок для написання нового коментаря;
 
-The _main_ part contains.
-
-Big picture underneath the tags to search for the entry title, the author's avatar, block information (number of views, comments, preferences and extensions), the text of the article with the quote, the unit Share this post (social networking icons to spread the article). 
-
-
-Below the block About THe Author (the author's Avatar, name, link, social icons and a brief description).
-
-
-Below the comments section (the comments and a form for leaving a comment).
-
-The _footer_ is divided into two parts.
-
-* The first contains some information about the organization.
-* Secondly the copyright and social icons. 
+Футер містить короткий опис, деякі посилання, користувальницьке меню,  копірайт та соціалбар.
 
 ***
 
