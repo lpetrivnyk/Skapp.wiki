@@ -1,13 +1,14 @@
-## Grid Full Width
+## Сторінка Grid Full
 ***
+Містить хедер,  основна частина та футер. 
 
-_Header_ contains again a button changes the view settings of the site.
+Хедер містить в собі логотип, навігаційне меню та заголовок.
 
-In _the main_ part spaced posts, formatted _**3x3**_ grid, below them is the number of such pages where you can go to them.
+Основна частина містять записи блогу в короткому описі від форматовані сіткою 3х3. 
 
-The _footer _is divided into two parts.
-* The first contains some information about the organization.
-* Secondly the copyright and social icons.
+Картка запису містить картинку на якій вказана дата публікації, заголовок, підпис автора, короткий опис, теги для пошуку, та кількість коментарів. В низу основної частини міститься перемикач між сторінками.
+
+Футер містить короткий опис, деякі посилання, користувальницьке меню,  копірайт та соціалбар.
 
 ***
 
