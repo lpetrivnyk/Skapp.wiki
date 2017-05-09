@@ -1,7 +1,7 @@
 ## Grid Full Width
 ***
 
-**_Header _**contains again a button changes the view settings of the site.
+_Header_ contains again a button changes the view settings of the site.
 
 In _the main_ part spaced posts, formatted _**3x3**_ grid, below them is the number of such pages where you can go to them.
 
