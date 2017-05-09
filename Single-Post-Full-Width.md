@@ -2,7 +2,7 @@
 
 ***
 
-The header contains menu, click settings.
+The _header_ contains menu, click settings.
 
 
 The _main_ part is to expand the entry. 
