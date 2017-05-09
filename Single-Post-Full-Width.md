@@ -17,8 +17,8 @@ Below the comments section (the comments and a form for leaving a comment).
 
 The _footer_ is divided into two parts.
 
-The first contains some information about the organization.
-Secondly the copyright and social icons. 
+* The first contains some information about the organization.
+* Secondly the copyright and social icons. 
 
 ***
 
