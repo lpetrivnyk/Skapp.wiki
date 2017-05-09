@@ -1,32 +1,36 @@
-## Single Post Image
+## Сторінка Single Post Full
 
 ***
+Містить хедер,  основна частина та футер. 
 
-The _header_ contains menu, click settings.
+Хедер містить в собі логотип, навігаційне меню та заголовок.
 
+Основна частина сторінки поділена на контент та сайдбар.
 
-The _main_ part is divided into blocks.
+**Контент містить:**
+* велику картинку;
+* теги для пошуку статті;
+* назву статті;
+* аватар автора;
+* кількість переглядів;
+* кількість коментарів;
+* кількість вподобань;
+* кількість поширень статті в соціальних мережах;
+* текст статті;
+* блок із соціальними іконками для поширювання статті;
+* блок з автором (аватар, ім’я, соціальні іконки на сторінку автора,  коротка біографія);
+* блок коментарів до статті (аватар користувача, ім’я, дату та текст);
+* блок для написання нового коментаря;
 
+Сайдбар:
+* пошук;
+* категорії статей;
+* перелік 3 найпопулярніших статей;
+* блок з популярними тегами;
+* текстовий віджет;
 
-_First_ this article. Which contains:
+Футер містить короткий опис, деякі посилання, користувальницьке меню,  копірайт та соціалбар.
 
-Big picture underneath the tags to search for the entry title, the author's avatar, block information (number of views, comments, preferences and extensions), the text of the article with the quote, the unit Share this post (social networking icons to spread the article).
-
-The _second_ is the _sidebar_. Which are:
-* search articles;
-* category;
-* section popular;
-* tags popular articles;
-* text widget;
-
-Below the block About THe Author (the author's Avatar, name, link, social icons and a brief description).
-
-Below the comments section (the comments and a form for leaving a comment).
-
-The _footer_ is divided into two parts.
-
-The first contains some information about the organization.
-Secondly the copyright and social icons.
 
 ***
 ![](https://github.com/ukrainian199/Skapp/blob/master/preview/Single%20Post%20Image.png)
