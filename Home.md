@@ -1,13 +1,20 @@
-## Welcome to the Skapp wiki!
-### The home page of the website.
+## **Головна сторінка** типу _Landin page_.
+
 ***
-In _header_ there is a menu button that change the settings of the site and the download button of the app.
 
-In the section _Discover Our App_ contains video.
+Містить в собі _хедер_, _вісім секцій_ та _футер_.
+Хедер містить в собі логотип, навігаційне меню та заголовок.
+Під хедером розташований блок milestones він поділений на 3 під-блоки в яких розміщується текст.
+Секція **About Skapp** на фоні картинки та виражений блок з текстом.
+Секція **Awesome Features** містить заголовок, список з іконками та текстом.
+Секція **App Screenshots** містить заголовок та слайдер із скріншотів програми.
+В секція **Discover Our App** знаходиться заголовок,  відео програвач та текст з описом.
+Секція **Choose Your Plan** містить заголовок, текст, дві кнопки та 2 картки із запропонованими тарифами на яких також розміщенні кнопки покупки.
+Секція **Get Skapp**  Now містить дві зміщенні картинки, заголовок три кнопки з іконками операційних систем для завантаження при стосунку.
+Секція **Latest Post** це секція з переліком останніх 5 записів в блозі. Вигляд записів
+Секція **Contact **містить форму зворотного зв’язку, та контакти організації.
+В футері міститься логотип при стосунку, нижче копірайт та соціалбар. 
 
-Section _Choose Your Plan_ contains two cards with the descriptions of the 2 packages available for purchase.
-
-Section _Get Skapp Now_ contains three buttons loading three different OS.
 
 ***
 
