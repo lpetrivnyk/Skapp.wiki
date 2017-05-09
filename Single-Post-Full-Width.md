@@ -15,6 +15,11 @@ Below the block About THe Author (the author's Avatar, name, link, social icons 
 
 Below the comments section (the comments and a form for leaving a comment).
 
+The _footer_ is divided into two parts.
+
+The first contains some information about the organization.
+Secondly the copyright and social icons. 
+
 ***
 
 ![](https://github.com/ukrainian199/Skapp/blob/master/preview/Single%20Post%20Full%20Width.png)
