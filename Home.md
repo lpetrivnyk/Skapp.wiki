@@ -9,4 +9,6 @@ Section _Choose Your Plan_ contains two cards with the descriptions of the 2 pac
 
 Section _Get Skapp Now_ contains three buttons loading three different OS.
 
+***
+
 ![](https://github.com/ukrainian199/Skapp/blob/master/preview/index.png)
