@@ -26,7 +26,6 @@
 
 В футері міститься логотип при стосунку, нижче копірайт та соціалбар. 
 
-
 ***
 
 ![](https://github.com/ukrainian199/Skapp/blob/master/preview/index.png)
