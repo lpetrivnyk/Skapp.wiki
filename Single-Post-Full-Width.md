@@ -5,7 +5,7 @@
 The _header_ contains menu, click settings.
 
 
-The _main_ part is to expand the entry. 
+The _main_ part contains.
 
 Big picture underneath the tags to search for the entry title, the author's avatar, block information (number of views, comments, preferences and extensions), the text of the article with the quote, the unit Share this post (social networking icons to spread the article). 
 
